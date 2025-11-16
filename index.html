@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Mockup</title>
+
+  <!-- Google fonts (you can change) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --green:#274431;     /* deep green */
+      --cream:#efe9dc;     /* off white */
+      --mustard:#f2a71b;   /* orange/yellow accent */
+      --dark:#0f0f0f;
+      --muted:#6b6b6b;
+      --card-shadow: 0 8px 30px rgba(0,0,0,0.25);
+      --max-w:1100px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Montserrat,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial}
+    body{background:var(--cream);color:var(--dark);-webkit-font-smoothing:antialiased}
+
+    .container{max-width:var(--max-w);margin:0 auto;padding:24px}
+
+    /* Hero */
+    .hero{background:var(--green);color:var(--cream);border-radius:6px;overflow:hidden;position:relative;padding:48px 40px;display:grid;grid-template-columns:1fr 420px;gap:28px}
+
+    .hero .left{
+      position:relative;
+      padding-top:30px;
+    }
+
+    .logo{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+    .logo .dot{width:14px;height:14px;border-radius:3px;background:var(--mustard)}
+    .logo h1{font-family:Playfair Display,serif;margin:0;font-size:20px}
+
+    .eyebrow{font-size:14px;opacity:0.9}
+
+    h2.big{font-family:Playfair Display,serif;font-size:86px;margin:8px 0 0;line-height:0.85;letter-spacing:1px}
+    .big.alt-outline{position:absolute;right:10px;top:20px;color:transparent;-webkit-text-stroke:1px rgba(242,167,27,0.7);font-size:110px;font-weight:700;pointer-events:none;user-select:none}
+
+    .hero-text{margin-top:18px;max-width:520px}
+    .hero-text p{margin:0;color:var(--cream);opacity:0.95}
+
+    /* photo + contact column */
+    .side-card{display:flex;flex-direction:column;align-items:center;gap:18px}
+    .portrait{
+      width:320px;height:360px;background:#111;border-radius:6px;background-size:cover;background-position:center;box-shadow:var(--card-shadow);position:relative;overflow:hidden;}
+
+    .contact-card{background:rgba(0,0,0,0.75);color:var(--cream);padding:18px;border-radius:6px;min-width:260px}
+    .contact-card h4{margin:0 0 6px}
+    .contact-card p{margin:4px 0;font-size:14px}
+
+    .scroll-btn{position:absolute;left:50%;transform:translateX(-50%);bottom:-22px;background:var(--mustard);border-radius:50%;width:84px;height:84px;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--green);box-shadow:var(--card-shadow)}
+
+    /* About / two-column main section */
+    .main{display:grid;grid-template-columns:1fr 360px;gap:28px;margin-top:60px}
+
+    .about{background:transparent;padding:28px}
+    .about h3{font-family:Playfair Display,serif;font-size:40px;margin:0 0 8px}
+    .about p{color:var(--muted);line-height:1.6}
+
+    .cta-link{display:inline-flex;align-items:center;gap:10px;background:var(--mustard);color:var(--green);padding:10px 16px;border-radius:999px;margin-top:18px;text-decoration:none;font-weight:600}
+
+    /* Resume columns */
+    .resume{background:var(--green);color:var(--cream);padding:22px;border-radius:6px}
+    .resume h4{margin:0 0 10px}
+    .meta-pill{display:inline-block;background:var(--mustard);color:var(--green);padding:6px 10px;border-radius:20px;margin:6px 8px 6px 0;font-weight:600}
+
+    /* Education + Experience area */
+    .grid-section{display:grid;grid-template-columns:1fr 360px;gap:28px;margin-top:28px}
+
+    .card{background:var(--cream);padding:18px;border-radius:6px;box-shadow:var(--card-shadow)}
+    .card h4{font-family:Playfair Display,serif;margin:0 0 8px}
+
+    .experience .yellow-box{background:var(--mustard);color:var(--green);padding:18px;border-radius:6px}
+    .experience li{margin:12px 0}
+
+    .skills{background:var(--green);color:var(--cream);padding:18px;border-radius:6px}
+    .skill-list{display:flex;flex-wrap:wrap;gap:8px}
+    .skill-pill{background:rgba(255,255,255,0.06);padding:8px 10px;border-radius:999px;font-size:13px}
+
+    /* Footer-ish areas */
+    .two-col{display:flex;gap:24px}
+    .lang .lang-row{display:flex;justify-content:space-between;gap:16px}
+
+    /* small screens */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr; padding:28px}
+      .main,.grid-section{grid-template-columns:1fr}
+      .portrait{width:260px;height:300px}
+      .side-card{align-items:flex-start}
+      h2.big{font-size:56px}
+      .big.alt-outline{display:none}
+      .container{padding:16px}
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- HERO -->
+    <header class="hero" role="banner">
+      <div class="left">
+        <div class="logo"><span class="dot"></span><h1>Han Nguyen</h1></div>
+        <div class="eyebrow">PORTFOLIO</div>
+        <h2 class="big">PORTFOLIO</h2>
+        <div class="big alt-outline">PORTFOLIO</div>
+
+        <div class="hero-text">
+          <p>I love design and anything related to art. I approach problems in a rational and pragmatic way and seek the simplest and most functional solutions possible.</p>
+        </div>
+
+      </div>
+
+      <aside class="side-card" aria-label="Contact & portrait">
+        <div class="portrait" id="portrait" style="background-image:url('/mnt/data/Portfolio _ CV _ Graphic Design _ Digital Marketing - Han Nguyen.jpeg');"></div>
+
+        <div class="contact-card">
+          <h4>Contact</h4>
+          <p>📍 Narbonne, France</p>
+          <p>✉️ nhb1999@gmail.com</p>
+          <p>📞 07 82 84 59 00</p>
+        </div>
+
+      </aside>
+
+      <button class="scroll-btn" id="scrollBtn">Scroll<br/>down</button>
+    </header>
+
+    <!-- MAIN ABOUT + CONTACT -->
+    <section class="main">
+      <div class="about">
+        <h3>Hello, I'm Han!</h3>
+        <p>I am a self-taught Graphic Designer based in Viet Nam with extensive marketing and communication experience. I am currently living in France and pursuing a degree in Digital Web & Project Management.</p>
+
+        <a class="cta-link" href="#">linkedin.com/in/han-nnb</a>
+      </div>
+
+      <aside class="resume">
+        <h4>Quick Info</h4>
+        <div class="meta-pill">2nd August 1999</div>
+        <div class="meta-pill">Vietnamese</div>
+
+        <h4 style="margin-top:16px">Technical skills</h4>
+        <div class="skill-list">
+          <span class="skill-pill">Ps</span>
+          <span class="skill-pill">Ai</span>
+          <span class="skill-pill">Id</span>
+          <span class="skill-pill">Xd</span>
+          <span class="skill-pill">Pr</span>
+        </div>
+
+      </aside>
+    </section>
+
+    <!-- Education + Experience -->
+    <section class="grid-section">
+      <div class="card education">
+        <h4>Education</h4>
+        <ul>
+          <li><strong>2022-2023</strong> — Digital Campus, Montpellier (Digital Web & Project Management)</li>
+          <li><strong>2021-2022</strong> — IUT de Béziers (Commercialisation Technique)</li>
+          <li><strong>2017-2020</strong> — Economic University, Danang (International Business)</li>
+        </ul>
+      </div>
+
+      <div class="experience">
+        <div class="yellow-box">
+          <h4>Experience</h4>
+          <ul>
+            <li><strong>2022</strong> Marketing Intern — Social media content creator</li>
+            <li><strong>2021</strong> Freelancer — Logos, posters, presentations</li>
+            <li><strong>2020</strong> Graphic Designer — Designed promotional materials</li>
+          </ul>
+        </div>
+
+        <div style="height:16px"></div>
+
+        <div class="skills card">
+          <h4>More skills</h4>
+          <div class="skill-list" style="margin-top:8px">
+            <span class="skill-pill">Packaging</span>
+            <span class="skill-pill">Visual design</span>
+            <span class="skill-pill">UI/UX design</span>
+            <span class="skill-pill">User Research</span>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Bottom blocks: Language & Hobbies -->
+    <section style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px">
+      <div class="card lang">
+        <h4>Language</h4>
+        <div class="lang-row">
+          <div>
+            <strong>English</strong><div>Fluent</div>
+          </div>
+          <div>
+            <strong>French</strong><div>Intermediate</div>
+          </div>
+          <div>
+            <strong>Vietnamese</strong><div>Native</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card hobbies">
+        <h4>Hobbies & Interests</h4>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:8px">
+          <div style="min-width:80px">🎨 Digital art</div>
+          <div style="min-width:80px">🧶 Crochet</div>
+          <div style="min-width:80px">🎵 Funky/Jazzy</div>
+          <div style="min-width:80px">🐱 Cat, cat and cat</div>
+        </div>
+      </div>
+    </section>
+
+    <footer style="text-align:center;margin:36px 0;color:var(--muted);font-size:14px">© Portfolio mock — created as single-file HTML (editable)</footer>
+
+  </div>
+
+  <script>
+    // Small JS: scroll to the main content
+    document.getElementById('scrollBtn').addEventListener('click',function(){
+      document.querySelector('.main').scrollIntoView({behavior:'smooth',block:'start'});
+    });
+
+    // Simple responsive portrait fallback if image not found
+    (function(){
+      var el = document.getElementById('portrait');
+      var img = new Image();
+      img.onload = function(){ /* loaded */ };
+      img.onerror = function(){
+        // fallback gradient + silhouette
+        el.style.backgroundImage = 'linear-gradient(135deg, rgba(242,167,27,0.12), rgba(39,68,49,0.4))';
+        el.innerHTML = '<svg width="100%" height="100%" viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg'><g fill="#ffffff22"><rect width="100%" height="100%"/></g><g transform="translate(40,30)" fill="#ffffff88"><circle cx="60" cy="60" r="40"/></g></svg>'
+      };
+      // point to the provided file path from the conversation (may need local adjust)
+      img.src = '/mnt/data/Portfolio _ CV _ Graphic Design _ Digital Marketing - Han Nguyen.jpeg';
+    })();
+  </script>
+</body>
+</html>
